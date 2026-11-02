@@ -15,6 +15,6 @@ Building reinforcement learning systems inspired by biology, cognition, and emer
 - Emergent social behavior in RL environments
 
 ### Connect 
-- pakhibanchalia2418@gmail.com
+- pakhibanchalia24@gmail.com
 - <a href="https://x.com/PakhiBanchalia">X</a>
 - <a href="https://t.me/pakhi2430">Telegram</a> 
