@@ -10,4 +10,4 @@ I take products from 0 to 1: AI, back end, front end and design, often all at on
 Early-stage startups · LLM agents · Product design · Shipping fast
 
 ### Connect
-[Website](https://pakhibanchalia.github.io/) · [LinkedIn](https://www.linkedin.com/in/pakhibanchalia/) · [Email](mailto:pakhibanchalia24@gmail.com) · [X](https://x.com/PakhiBanchalia) · [Telegram](https://t.me/pakhi2430) · [CV](https://pakhibanchalia.github.io/cv/)
+[Website](https://pakhibanchalia.github.io/) · [Email](mailto:pakhibanchalia24@gmail.com) · [X](https://x.com/PakhiBanchalia) · [LinkedIn](https://www.linkedin.com/in/pakhibanchalia/) · [Telegram](https://t.me/pakhi2430) · [CV](https://pakhibanchalia.github.io/cv/)
