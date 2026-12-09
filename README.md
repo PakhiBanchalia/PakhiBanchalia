@@ -1,20 +1,13 @@
-## Hi, I’m Pakhi
+# Hi, I'm Pakhi
 
-Building reinforcement learning systems inspired by biology, cognition, and emergence.
+I take products from 0 to 1: AI, back end, front end and design, often all at once.
 
-### Interests
-- Reinforcement Learning
-- AI Alignment
-- Multi-Agent Systems
-- Homeostatic Agents
-- Curiosity & Exploration
+### Currently
+- Building AI products end to end at **[Raumdeuter](https://dieraumdeuter.com/)**
+- Shipping side projects and hackathon builds, like [Polaris](https://polaris-hacknation.vercel.app/) and [Alignd](https://github.com/PakhiBanchalia/sponsorship-agent)
 
-### Currently Working On
-- Homeostatic RL architectures
-- System 1 / System 2 agents
-- Emergent social behavior in RL environments
+### Into
+Early-stage startups · LLM agents · Product design · Shipping fast
 
-### Connect 
-- pakhibanchalia24@gmail.com
-- <a href="https://x.com/PakhiBanchalia">X</a>
-- <a href="https://t.me/pakhi2430">Telegram</a> 
+### Connect
+[Website](https://pakhibanchalia.github.io/) · [LinkedIn](https://www.linkedin.com/in/pakhibanchalia/) · [Email](mailto:pakhibanchalia24@gmail.com) · [X](https://x.com/PakhiBanchalia) · [Telegram](https://t.me/pakhi2430) · [CV](https://pakhibanchalia.github.io/cv/)
